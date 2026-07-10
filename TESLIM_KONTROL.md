@@ -11,7 +11,7 @@ PDF'deki proje gereksinimlerine göre mevcut durum:
 - CSS tercihi: Tailwind CSS kullanılıyor.
 - TODO benzeri uygulama: görev ekleme, listeleme, güncelleme, tamamlama ve silme işlemleri mevcut.
 - LocalStorage: görevler tarayıcıda saklanıyor.
-- Proje ekran görüntüsü: `public/project-screenshot.png` eklendi.
+- Proje ekran görüntüsü: `public/ali-rubar-kal-project-screenshot.png` eklendi.
 - GitHub public repo linki: https://github.com/alirkal34-jpg/todo-app-gorev-yoneticisi
 - Netlify canlı yayın linki: https://todo-app-gorev-yoneticisi.netlify.app/
 

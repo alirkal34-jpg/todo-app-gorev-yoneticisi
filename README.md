@@ -58,7 +58,7 @@ npm run build
 
 ## Ekran Görüntüsü
 
-![Görev Yöneticisi ekran görüntüsü](public/project-screenshot.png)
+![Görev Yöneticisi ekran görüntüsü](public/ali-rubar-kal-project-screenshot.png)
 
 ## Teslim Notları
 
