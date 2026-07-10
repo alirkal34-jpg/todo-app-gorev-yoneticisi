@@ -2,6 +2,12 @@
 
 React, Vite ve Tailwind CSS ile hazırlanmış basit bir TODO uygulaması.
 
+## Proje Bilgileri
+
+- Geliştiren: Ali Rubar Kal
+- Proje adı: Görev Yöneticisi
+- Repo adı: todo-app-gorev-yoneticisi
+
 ## Linkler
 
 - Canlı demo: https://todo-app-gorev-yoneticisi.netlify.app/

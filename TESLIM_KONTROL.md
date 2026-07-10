@@ -2,6 +2,9 @@
 
 PDF'deki proje gereksinimlerine göre mevcut durum:
 
+- Geliştiren: Ali Rubar Kal.
+- Proje adı: Görev Yöneticisi.
+- Repo adı: `todo-app-gorev-yoneticisi`.
 - Modern JavaScript kütüphanesi: React kullanılıyor.
 - Kurulum ve build altyapısı: Vite kullanılıyor, `npm run build` başarılı.
 - Klasör yapısı: `src/components`, `src/pages`, `src/interfaces` mevcut.
