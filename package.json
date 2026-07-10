@@ -3,6 +3,11 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "homepage": "https://todo-app-gorev-yoneticisi.netlify.app/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alirkal34-jpg/todo-app-gorev-yoneticisi.git"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",

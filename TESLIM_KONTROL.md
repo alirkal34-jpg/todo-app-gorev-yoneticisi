@@ -1,16 +1,18 @@
 # Teslim Kontrol Listesi
 
-PDF'deki proje gereksinimlerine gore mevcut durum:
+PDF'deki proje gereksinimlerine göre mevcut durum:
 
-- Modern JavaScript kutuphanesi: React kullaniliyor.
-- Kurulum ve build altyapisi: Vite kullaniliyor, `npm run build` basarili.
-- Klasor yapisi: `src/components`, `src/pages`, `src/interfaces` mevcut.
-- CSS tercihi: Tailwind CSS kullaniliyor.
-- TODO benzeri uygulama: gorev ekleme, listeleme, guncelleme, tamamlama ve silme islemleri mevcut.
-- LocalStorage: gorevler tarayicida saklaniyor.
-- Proje ekran goruntusu: `public/project-screenshot.png` eklendi.
+- Modern JavaScript kütüphanesi: React kullanılıyor.
+- Kurulum ve build altyapısı: Vite kullanılıyor, `npm run build` başarılı.
+- Klasör yapısı: `src/components`, `src/pages`, `src/interfaces` mevcut.
+- CSS tercihi: Tailwind CSS kullanılıyor.
+- TODO benzeri uygulama: görev ekleme, listeleme, güncelleme, tamamlama ve silme işlemleri mevcut.
+- LocalStorage: görevler tarayıcıda saklanıyor.
+- Proje ekran görüntüsü: `public/project-screenshot.png` eklendi.
+- GitHub public repo linki: https://github.com/alirkal34-jpg/todo-app-gorev-yoneticisi
+- Netlify canlı yayın linki: https://todo-app-gorev-yoneticisi.netlify.app/
 
-Teslim formu icin kullanicinin eklemesi gereken dis baglantilar:
+Teslim formuna eklenecek bağlantılar:
 
-- GitHub public repo linki
-- Netlify, Vercel veya muadili canli yayin linki
+- GitHub: https://github.com/alirkal34-jpg/todo-app-gorev-yoneticisi
+- Netlify: https://todo-app-gorev-yoneticisi.netlify.app/

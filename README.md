@@ -2,6 +2,11 @@
 
 React, Vite ve Tailwind CSS ile hazırlanmış basit bir TODO uygulaması.
 
+## Linkler
+
+- Canlı demo: https://todo-app-gorev-yoneticisi.netlify.app/
+- GitHub repo: https://github.com/alirkal34-jpg/todo-app-gorev-yoneticisi
+
 ## Özellikler
 
 - Görev ekleme
@@ -51,5 +56,5 @@ npm run build
 
 ## Teslim Notları
 
-- GitHub public repo linki teslim formuna eklenmelidir.
-- Netlify, Vercel veya benzeri bir servis ile yayınlanan canlı proje linki teslim formuna eklenmelidir.
+- GitHub public repo linki: https://github.com/alirkal34-jpg/todo-app-gorev-yoneticisi
+- Netlify canlı proje linki: https://todo-app-gorev-yoneticisi.netlify.app/
